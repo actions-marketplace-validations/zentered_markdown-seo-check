@@ -1,7 +1,7 @@
 branding:
   color: green
   icon: check-square
-description: 'Check markdown files '
+description: 'Deprecated. Check markdown files '
 inputs:
   includes:
     description: Glob to include specific files or folders
@@ -25,5 +25,5 @@ inputs:
     default: 100
 name: Markdown SEO Check
 runs:
-  main: dist/index.js
-  using: node12
+  main: dist/index.mjs
+  using: node24
